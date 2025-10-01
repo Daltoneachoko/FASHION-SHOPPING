@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fashion Store</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #fdfdfd;
+      color: #333;
+    }
+
+    header {
+      background-color: #ff4d6d;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background-color: #fff;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 15px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #ff4d6d;
+      font-weight: bold;
+    }
+
+    .categories {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      padding: 40px 20px;
+    }
+
+    .category {
+      background-color: #ffe6eb;
+      border-radius: 10px;
+      padding: 20px;
+      width: 250px;
+      margin: 15px;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .sales {
+      padding: 30px;
+      background-color: #fff0f5;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+
+    th, td {
+      border: 1px solid #ffb3c6;
+      padding: 12px;
+      text-align: center;
+    }
+
+    th {
+      background-color: #ff99b3;
+      color: white;
+    }
+
+    .benefits {
+      padding: 30px;
+      background-color: #f9f9f9;
+    }
+
+    .benefits ul {
+      list-style: square;
+      padding-left: 20px;
+    }
+
+    footer {
+      background-color: #ff4d6d;
+      color:  white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Fashion Store</h1>
+    <p>Your one-stop shop for trendy fashion</p>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Men</a>
+    <a href="#">Women</a>
+    <a href="#">Accessories</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <section class="categories">
+    <div class="category">
+      <h2>Men's Wear</h2>
+      <p>Stylish shirts, jeans, jackets & more</p>
+    </div>
+    <div class="category">
+      <h2>Women's Wear</h2>
+      <p>Elegant dresses, tops, skirts & more</p>
+    </div>
+    <div class="category">
+      <h2>Accessories</h2>
+      <p>Bags, watches, sunglasses & more</p>
+    </div>
+  </section>
+
+  <section class="sales">
+    <h2> Upcoming Sale Offers</h2>
+    <table>
+      <tr>
+        <th>Sale Name</th>
+        <th>Start Date</th>
+        <th>Discount</th>
+        <th>Category</th>
+      </tr>
+      <tr>
+        <td>Winter Clearance</td>
+        <td>Oct 10, 2025</td>
+        <td>Up to 50% Off</td>
+        <td>Men & Women</td>
+      </tr>
+      <tr>
+        <td>Accessories Bonanza</td>
+        <td>Oct 15, 2025</td>
+        <td>Buy 1 Get 1 Free</td>
+        <td>Accessories</td>
+      </tr>
+      <tr>
+        <td>Festive Fashion Week</td>
+        <td>Nov 1, 2025</td>
+        <td>Flat 30% Off</td>
+        <td>All Categories</td>
+      </tr>
+    </table>
+  </section>
+
+  <section class="benefits">
+    <h2>Why Shop With Us?</h2>
+    <ul>
+      <li> Premium quality fashion at affordable prices</li>
+      <li> Fast and free delivery on orders over $50</li>
+      <li> Easy returns and exchanges</li>
+      <li> Exclusive member discounts and rewards</li>
+    </ul>
+  </section>
+
+  <footer>
+    &copy; 2025 Fashion Store. All rights reserved.
+  </footer>
+
+</body>
+</html>
